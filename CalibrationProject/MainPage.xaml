@@ -1,0 +1,40 @@
+﻿<ContentPage x:Class="CalibrationProject.MainPage" xmlns:local="clr-namespace:CalibrationProject.ViewModels">
+    <AbsoluteLayout xmlns="http://schemas.microsoft.com/dotnet/2021/maui">
+        <StackLayout AbsoluteLayout.LayoutFlags="None" Margin="20,0,-20,0" Padding="0,0,0,0" Spacing="5">
+            <Label FontAttributes="Bold" FontSize="31" HorizontalOptions="Center" Text="Calibration Project" VerticalOptions="Center" />
+            <Label FontAttributes="Italic" FontSize="15" HorizontalOptions="Center" Text="Make Prediction" />
+
+            <Editor Text="{Binding NewPredictionText, Mode=TwoWay}" Placeholder="Prediction" AutoSize="TextChanges" ZIndex="9"/>
+
+            <Editor Text="{Binding NewPredictionProbobility, Mode=TwoWay}" Placeholder="Probability (from 1 to 99)" AutoSize="TextChanges" ZIndex="10" Margin="0, 10, 0, 10"/>
+
+            <Editor Text="{Binding NewPredictionCategory, Mode=TwoWay}" Placeholder="Category" AutoSize="TextChanges" ZIndex="11" />
+
+            <Button Text="Create" Command="{Binding AddPredictionCommand}" />
+            <Button Margin="190,0,0,0" Text="Statistics" Command="{Binding GoToStatisticPageCommand}"/>
+            <Label Margin="0,20,0,0" Text="Predictions:" />
+            <CollectionView ItemsSource="{Binding WaitPredictionItems}" SelectionMode="Single" HeightRequest="320">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <StackLayout Padding="5">
+
+
+                            <Label Text="{Binding Title}" FontSize="13"/>
+                            <StackLayout Orientation="Horizontal" Padding="5">
+                                <Label Text=" Probobility: " FontSize="13"/>
+                                <Label Text="{Binding Probobility}" FontSize="13"/>
+                                <Label Text="%" FontSize="13"/>
+                            </StackLayout>
+                            
+                            <StackLayout Orientation="Horizontal" Padding="5">
+                                <Button Text="✓" Command="{Binding Source={RelativeSource AncestorType={x:Type local:MainViewModel}}, Path=ConfirmPredictionCommand}" CommandParameter="{Binding .}"/>
+                                <Button Text="✗" Command="{Binding Source={RelativeSource AncestorType={x:Type local:MainViewModel}}, Path=DenyPredictionCommand}" CommandParameter="{Binding .}"/>
+                            </StackLayout>
+                        </StackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            
+        </StackLayout>
+    </AbsoluteLayout>
+</ContentPage>

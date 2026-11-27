@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\calibrationproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\calibrationproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\models\\predictionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\models\\predictionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\statistics.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\statistics.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\addprediction.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\addprediction.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|c:\\users\\rp\\source\\repos\\calibrationproject\\calibrationproject\\data\\predictiondatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776357B1-1AD6-9EDC-B832-3DA1562CAB4B}|CalibrationProject\\CalibrationProject.csproj|solutionrelative:calibrationproject\\data\\predictiondatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalibrationProject",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\CalibrationProject.csproj",
+              "RelativeDocumentMoniker": "CalibrationProject\\CalibrationProject.csproj",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\CalibrationProject.csproj",
+              "RelativeToolTip": "CalibrationProject\\CalibrationProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-18T08:50:26.622Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CalibrationProject"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "CalibrationProject\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\MauiProgram.cs",
+              "RelativeToolTip": "CalibrationProject\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:47:02.888Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PredictionItem.cs",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\Models\\PredictionItem.cs",
+              "RelativeDocumentMoniker": "CalibrationProject\\Models\\PredictionItem.cs",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\Models\\PredictionItem.cs",
+              "RelativeToolTip": "CalibrationProject\\Models\\PredictionItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:13:01.287Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddPrediction.xaml",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\AddPrediction.xaml",
+              "RelativeDocumentMoniker": "CalibrationProject\\AddPrediction.xaml",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\AddPrediction.xaml",
+              "RelativeToolTip": "CalibrationProject\\AddPrediction.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T18:32:15.72Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CalibrationProject\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\MainPage.xaml",
+              "RelativeToolTip": "CalibrationProject\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-14T17:14:45.314Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Statistics.xaml",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\Statistics.xaml",
+              "RelativeDocumentMoniker": "CalibrationProject\\Statistics.xaml",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\Statistics.xaml",
+              "RelativeToolTip": "CalibrationProject\\Statistics.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-16T09:05:56.115Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "CalibrationProject\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "CalibrationProject\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAuwIAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T14:19:37.937Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PredictionDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\Data\\PredictionDatabase.cs",
+              "RelativeDocumentMoniker": "CalibrationProject\\Data\\PredictionDatabase.cs",
+              "ToolTip": "C:\\Users\\rp\\source\\repos\\CalibrationProject\\CalibrationProject\\Data\\PredictionDatabase.cs",
+              "RelativeToolTip": "CalibrationProject\\Data\\PredictionDatabase.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T11:06:25.435Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<ContentPage x:Class="CalibrationProject.AddPrediction"
+             Title="AddPrediction">
+    <AbsoluteLayout HorizontalOptions="Center" xmlns="http://schemas.microsoft.com/dotnet/2021/maui">
+        <StackLayout  AbsoluteLayout.LayoutFlags="None" Spacing="10">
+            <Button Margin="0,0,170,0" Padding="0,0,0,0" Text="Back" Command="{Binding GoToMainPageCommand}"/>
+            <Label FontAttributes="Italic" FontSize="15" HorizontalOptions="Center" Text="Make Prediction" />
+            
+            <Editor Text="{Binding NewPredictionText, Mode=TwoWay}" Placeholder="Prediction" AutoSize="TextChanges" ZIndex="9"/>
+            
+            <Editor Text="{Binding NewPredictionProbobility, Mode=TwoWay}" Placeholder="Probability (from 1 to 99)" AutoSize="TextChanges" ZIndex="10" Margin="0, 10, 0, 10"/>
+            
+            <Editor Text="{Binding NewPredictionCategory, Mode=TwoWay}" Placeholder="Category" AutoSize="TextChanges" ZIndex="11" />
+            
+            <Button Text="Create" Command="{Binding AddPredictionCommand}" />
+        </StackLayout>
+    </AbsoluteLayout>
+</ContentPage>

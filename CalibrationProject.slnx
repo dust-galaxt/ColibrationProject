@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CalibrationProject/CalibrationProject.csproj">
+    <BuildType Project="Release" />
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

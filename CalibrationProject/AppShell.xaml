@@ -1,0 +1,22 @@
+<Shell
+    x:Class="CalibrationProject.AppShell"
+    xmlns:local="clr-namespace:CalibrationProject"
+    Title="CalibrationProject">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" 
+        FlyoutItemIsVisible="True"/>
+    <ShellContent
+    Title="Statistics"
+    ContentTemplate="{DataTemplate local:Statistics}"
+    Route="Statistics" 
+    FlyoutItemIsVisible="True"/>
+    <ShellContent
+    Title="AddPrediction"
+    ContentTemplate="{DataTemplate local:AddPrediction}"
+    Route="AddPrediction" 
+    FlyoutItemIsVisible="False"/>
+    
+</Shell>
